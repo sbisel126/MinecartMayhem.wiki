@@ -15,3 +15,9 @@ _Commands are still in development—placeholders are marked with `?`._
 | `/cart`        | Opens the cart selection menu                     |
 
 Update this page once commands are finalized.
+
+
+***
+---
+
+⬅️ [Back to Home](Home) • ➡️ [Next: Permissions](Permissions)
