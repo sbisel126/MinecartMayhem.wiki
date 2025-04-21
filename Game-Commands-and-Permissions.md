@@ -1,6 +1,4 @@
-This page outlines the available gameplay commands, player permissions, and available configurations.
 
-***
 ## 🔧 Commands
 
 _Commands are still in development—placeholders are marked with `?`._
@@ -11,7 +9,7 @@ _Commands are still in development—placeholders are marked with `?`._
 | `/race`        | Prompts the player to pick a map                  |
 | `/cart`        | Opens the cart selection menu                     |
 
-Update this page once commands are finalized.
+
 
 ***
 
