@@ -7,13 +7,7 @@ _Commands are still in development—placeholders are marked with `?`._
 
 | Command        | Description                                       |
 |----------------|---------------------------------------------------|
-| `/help`        | Displays available commands and tips              |
-| `?`            | Allows the player to drift                        |
-| `?`            | Uses the Feather powerup                          |
-| `?`            | Uses the Snowball powerup                         |
-| `?`            | Uses the Turtle Egg powerup                       |
-| `?`            | Uses the Fire Charge powerup                      |
-| `?`            | Uses the Shield powerup                           |
+| `/teleport`    | Allows admins to teleport around the map          |
 | `/race`        | Prompts the player to pick a map                  |
 | `/cart`        | Opens the cart selection menu                     |
 
