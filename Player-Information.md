@@ -39,3 +39,10 @@ The Sand Map is the complete opposite and offers a different setting for Minecra
 | Turtle Egg   | Green Shell      | Projectile attack        |
 | Fire Charge  | Fireball         | Projectile attack        |
 | Shield       | Temporary Shield | Defensive protection     |
+
+
+***
+
+---
+
+⬅️ [Back to Home](Home) • ➡️ [Next: Commands](Commands)
