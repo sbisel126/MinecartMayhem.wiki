@@ -42,7 +42,6 @@ The Sand Map is the complete opposite and offers a different setting for Minecra
 
 
 ***
-
 ---
 
-⬅️ [Back to Home](Home) • ➡️ [Next: Commands](Commands)
+⬅️ [Back to Home](Home) • ➡️ [Next: Game Commands and Permissions](Game-Commands-and-Permissions)
