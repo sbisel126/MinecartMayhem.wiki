@@ -19,8 +19,8 @@ Version Compatibility:
  - Server Software: PaperMC 1.21.4
 
 ## Navigation
-- [Player Information](Player Information)
 - [Setup Guide](Setup-Guide)
+- [Player Information](Player-Information)
 - [Commands](Commands)
 - [Permissions](Permissions)
 - [Database and Configuration](Database-and-Configuration)
