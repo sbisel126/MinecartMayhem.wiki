@@ -27,3 +27,8 @@
 * Start the server. The plugin should load automatically.   
 * Test the plugin using commands.   
 * Ensure all players have the correct resource pack to see appropriate skins for items such as carts and powerups.   
+
+***
+---
+
+⬅️ [Back to Home](Home) • ➡️ [Next: Database and Configurations](Database-and-Configurations)
