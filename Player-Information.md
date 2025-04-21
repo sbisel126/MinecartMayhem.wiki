@@ -32,7 +32,7 @@ The Sand Map is the complete opposite and offers a different setting for Minecra
 * Once the power has been gathered, the skulker box vanishes and gives the player a randomized powerup.
 * The box then respawns after 5 seconds.
 
-###Powerup list 
+### Powerup list 
 | Item         | Powerup Name     | Effect                   |
 |--------------|------------------|--------------------------|
 | Snowball     | Ice Ball         | Slows opponents          |
