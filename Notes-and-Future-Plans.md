@@ -1,5 +1,3 @@
-# Notes & Future Plans
-
 ## Gameplay Mode
 
 - Players are automatically placed in **Adventure Mode** during races.
