@@ -17,12 +17,12 @@ Cart 4 (Gold Cart): insert image
 ## Map Selection
 * After choosing their cart, players can choose which map they would like to race on. Our team design 2 different track layouts for them to choose from. 
 
-### Grass Map:
+### Grass Map
 The Grass Map is set in Minecraft's daft grassy field format. It features rivers, ponds, trees, hills, and caves to keep the players captivated while they race through!
 <img width="1512" alt="Screenshot 2025-04-21 at 2 05 07 PM" src="https://github.com/user-attachments/assets/64446b6c-7a7e-466e-b813-a6a890253eaa" />
 <img width="1512" alt="Screenshot 2025-04-21 at 2 07 29 PM" src="https://github.com/user-attachments/assets/caeae31b-cb68-4d2a-8d0e-d8fcdebe30b2" />
 
-### Sand Map: 
+### Sand Map 
 The Sand Map is the complete opposite and offers a different setting for Minecraft players to explore. It features cacti, lava spheres, and pyramids to keep the player entertained.
 
 ***
