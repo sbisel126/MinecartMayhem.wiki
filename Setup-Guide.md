@@ -23,7 +23,7 @@
 * Ensure all players have the correct resource pack to see appropriate skins for items such as carts and powerups.   
 
 ## Map Installation Instructions:
-* Download a copy of the map, located in the README.md of the plugin
+* Download a copy of the map (world.zip), located in the Resources directory. 
 * Delete the existing world file located within the Minecraft server directory
 * Place provided world file from downloaded copy into Minecraft server directory
 * Start the server
