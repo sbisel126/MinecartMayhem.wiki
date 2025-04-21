@@ -8,7 +8,7 @@ _Commands are still in development—placeholders are marked with `?`._
 | `/teleport`    | Allows admins to teleport around the map          |
 | `/race`        | Prompts the player to pick a map                  |
 | `/cart`        | Opens the cart selection menu                     |
-
+| `/wand`        | Gives admin ability to place itembox around the map|
 
 
 ***
@@ -20,7 +20,7 @@ _Commands are still in development—placeholders are marked with `?`._
 | `/race`       | All players                 |
 | `/cart`       | All players                 |
 | `/teleport`   | Admins only                 |
-
+| `/wand`       |Admins only                  |
 You can configure these in your server’s permission manager plugin 
 
 ---
