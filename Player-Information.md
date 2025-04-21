@@ -1,4 +1,4 @@
-# How To Play:
+# How To Play
 
 * Players enter a pre-race lobby where they choose a cart style and which map they would like to race on.
 * The race begins once all players have made their selections.
@@ -24,6 +24,9 @@ The Grass Map is set in Minecraft's daft grassy field format. It features rivers
 
 ### Sand Map: 
 The Sand Map is the complete opposite and offers a different setting for Minecraft players to explore. It features cacti, lava spheres, and pyramids to keep the player entertained.
+
+***
+
 ## Powerups
 * Power-ups are a core feature of Minecraft Mayhem. They are obtained by using your cart to drive over the light blue shulker boxes placed on the track.
 * Once the power has been gathered, the skulker box vanishes and gives the player a randomized powerup.
