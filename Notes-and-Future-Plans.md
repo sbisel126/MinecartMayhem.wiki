@@ -13,3 +13,8 @@
 - Track voting system
 - More customizable karts
 - Expanded multiplayer modes
+
+***
+---
+
+⬅️ [Back to Home](Home)
