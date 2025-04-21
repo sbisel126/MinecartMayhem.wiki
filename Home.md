@@ -20,7 +20,7 @@ Version Compatibility:
 
 ## Navigation
 - [Setup Guide](Setup-Guide)
-- [Powerups](Powerups)
+- 
 - [Commands](Commands)
 - [Permissions](Permissions)
 - [Database and Configuration](Database-and-Configuration)
