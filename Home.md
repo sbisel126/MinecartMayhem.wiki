@@ -17,3 +17,12 @@ Version Compatibility:
 
  - Minecraft Java Edition: 1.21.4
  - Server Software: PaperMC 1.21.4
+
+## 📚 Wiki Navigation
+- [Setup Guide](Setup-Guide)
+- [Powerups](Powerups)
+- [Commands](Commands)
+- [Permissions](Permissions)
+- [Database and Configuration](Database-and-Configuration)
+- [Notes and Future Plans](Notes-and-Future-Plans)
+
