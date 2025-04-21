@@ -23,7 +23,7 @@
 * Ensure all players have the correct resource pack to see appropriate skins for items such as carts and powerups.   
 
 ## Map Installation Instructions:
-* Download a copy of the map (world.zip), located in the Resources directory. 
+* Download a copy of the map (world.zip), located in the [Resources](https://github.com/sbisel126/MinecartMayhem/tree/master/Resources) directory. 
 * Delete the existing world file located within the Minecraft server directory
 * Unzip and place provided world file from downloaded copy into Minecraft server directory
 * Start the server
