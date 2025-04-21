@@ -10,7 +10,7 @@
 * Players are given the option to choose between 4 different cart design that our team members designed themselves! These carts are only aesthetically different, but developing carts with built in statistics and advantages would be great in the future!
 
 Cart 1 (Red Cart): insert image
-Cart 2 (Blue Cart: insert image
+Cart 2 (Blue Cart): insert image
 Cart 3 (white Cart): insert image
 Cart 4 (Gold Cart): insert image
 
