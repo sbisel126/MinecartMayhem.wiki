@@ -7,9 +7,23 @@
 * Players are showed their lap times and where they placed at the end of the race.
 
 ## Cart Selection
+* Players are given the option to choose between 4 different cart design that our team members designed themselves! These carts are only aesthetically different, but developing carts with built in statistics and advantages would be great in the future!
+
+Cart 1 (Red Cart): insert image
+Cart 2 (Blue Cart: insert image
+Cart 3 (white Cart): insert image
+Cart 4 (Gold Cart): insert image
 
 ## Map Selection
+* After choosing their cart, players can choose which map they would like to race on. Our team design 2 different track layouts for them to choose from. 
 
+### Grass Map:
+The Grass Map is set in Minecraft's daft grassy field format. It features rivers, ponds, trees, hills, and caves to keep the players captivated while they race through!
+<img width="1512" alt="Screenshot 2025-04-21 at 2 05 07 PM" src="https://github.com/user-attachments/assets/64446b6c-7a7e-466e-b813-a6a890253eaa" />
+<img width="1512" alt="Screenshot 2025-04-21 at 2 07 29 PM" src="https://github.com/user-attachments/assets/caeae31b-cb68-4d2a-8d0e-d8fcdebe30b2" />
+
+### Sand Map: 
+The Sand Map is the complete opposite and offers a different setting for Minecraft players to explore. It features cacti, lava spheres, and pyramids to keep the player entertained.
 ## Powerups
 * Power-ups are a core feature of Minecraft Mayhem. They are obtained by using your cart to drive over the light blue shulker boxes placed on the track.
 * Once the power has been gathered, the skulker box vanishes and gives the player a randomized powerup.
