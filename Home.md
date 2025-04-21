@@ -1,6 +1,6 @@
 Welcome to the MinecartMayhem wiki!
 
-Minecart Mayhem is a Mario Kart inspired racing game mode developed for the KSU Esports Minecraft server. Players compete by racing custom minecarts around themed tracks, using power-ups, and putting their skills to the test to win first place.
+Minecart Mayhem is a Paper-based & Mario Kart inspired racing game plugin developed for the KSU Esports Minecraft server. Players compete by racing custom minecarts around themed tracks, using power-ups, and putting their skills to the test to win first place.
 
 How To Play:
  - Players enter a pre-race lobby where they choose a cart style and which map they would like to race on.
