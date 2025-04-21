@@ -25,7 +25,7 @@
 ## Map Installation Instructions:
 * Download a copy of the map (world.zip), located in the Resources directory. 
 * Delete the existing world file located within the Minecraft server directory
-* Place provided world file from downloaded copy into Minecraft server directory
+* Unzip and place provided world file from downloaded copy into Minecraft server directory
 * Start the server
 
 ## Resource Pack Installation:
