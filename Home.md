@@ -17,11 +17,3 @@ Version Compatibility:
 
  - Minecraft Java Edition: 1.21.4
  - Server Software: PaperMC 1.21.4
-
-Dependencies:
- - WorldEdit
- - PaperAPI 1.21
- - Adventure API
- - MiniMessage
- - Component Logger
- - SQLite JDBC
