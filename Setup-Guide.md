@@ -18,10 +18,6 @@
 > * Download the Minecart Mayhem ‘.jar’ file from the GitHub repository: https://github.com/sbisel126/MinecartMayhem/tree/master/src/main/java/io/github/sbisel126/minecartMayhem  
 * Add the plugin ‘.jar’ file to the ‘/plugins’ folder   
 * Install a corresponding version of ProtocolLib, adding it to the plugins folder as mentioned above.  
-* Update resource pack requirements for automatic download. 
-> * require-resource-pack=true
-> * resource-pack=https\://github.com/sbisel126/MinecartMayhem/raw/refs/heads/master/Resources/kart.zip
-> * resource-pack-sha1=d49dbe616e91db71644193fc072de45bd1841b75
 * Start the server. The plugin should load automatically.   
 * Test the plugin using commands.   
 * Ensure all players have the correct resource pack to see appropriate skins for items such as carts and powerups.   
@@ -33,8 +29,10 @@
 * Start the server
 
 ## Resource Pack Installation:
-TODO
-***
----
+* Update server.properties file for automatic resource pack download. 
+> * require-resource-pack=true
+> * resource-pack=https\://github.com/sbisel126/MinecartMayhem/raw/refs/heads/master/Resources/kart.zip
+> * resource-pack-sha1=d49dbe616e91db71644193fc072de45bd1841b75
+
 
 ⬅️ [Back to Home](Home) • ➡️ [Next: Database and Configurations](Database-and-Configurations)
