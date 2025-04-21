@@ -1,4 +1,4 @@
-# Database & Configuration
+# Database & Configurations
 
 Minecart Mayhem stores data using **SQLite** for persistent player stats and preferences.
 
@@ -15,3 +15,8 @@ Minecart Mayhem stores data using **SQLite** for persistent player stats and pre
 
 - `/cart_menu` lets players select their cart style.
 - Preferences are saved and loaded from the database.
+
+***
+---
+
+⬅️ [Back to Home](Home) • ➡️ [Next: Notes and Future Plans](Notes-and-Future-Plans)
