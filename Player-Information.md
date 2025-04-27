@@ -9,10 +9,11 @@
 ## Cart Selection
 * Players are given the option to choose between 4 different cart design that our team members designed themselves! These carts are only aesthetically different, but developing carts with built in statistics and advantages would be great in the future!
 
-Cart 1 (Red Cart): insert image
-Cart 2 (Blue Cart): insert image
-Cart 3 (white Cart): insert image
-Cart 4 (Gold Cart): insert image
+- Cart 1 : ![image-2](https://github.com/user-attachments/assets/a72c32da-4add-4ae2-b83c-70ceebd1f1c8)
+- Cart 2: ![image](https://github.com/user-attachments/assets/52170ed2-f6e4-4f58-a3c0-4cbd3e69b2ab)
+- Cart 3 : ![image-3](https://github.com/user-attachments/assets/f130f173-49e7-4978-a7dd-243c5251f1b6)
+- Cart 4 :![image-4](https://github.com/user-attachments/assets/c8d3321c-0251-4091-a2f3-ce78f3f76a4a)
+
 
 ## Map Selection
 * After choosing their cart, players can choose which map they would like to race on. Our team design 2 different track layouts for them to choose from. 
@@ -39,7 +40,6 @@ The Sand Map is the complete opposite and offers a different setting for Minecra
 | Turtle Egg   | Green Shell      | Projectile attack        |
 | Fire Charge  | Fireball         | Projectile attack        |
 | Shield       | Temporary Shield | Defensive protection     |
-
 
 ***
 ---
